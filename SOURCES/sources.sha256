@@ -1,0 +1,6 @@
+e8444b05545ef0c2158075b8bcbc97d43072e7abf0c500428fd1c7d5e3413a0c  0001-dualboot-support.patch
+0cd2acef20e4b8f2894b4ce9a926cbc35195fad74cf429bd69e3d34357603039  0002-ostree-Copying-photon-config-to-boot-directory.patch
+d7a30645def135c60902dd710ba42bee9108194753ea7afb673bd4c9e5e00b33  0003-ostree-Adding-load-env-to-menuentry.patch
+4ca311355e0e5343e25e51acfc981e3adba1fef8fe53931cdd173569c9d4842e  0004-Revert-for-commit-https-github.com-ostreedev-ostree-.patch
+24cdb413163cec872dda583cc55eb070ee1472e6fb1fbf1a4a5e8aeafbeb8b8c  91-ostree.preset
+af8d080b9585e7fd1faba8f022967e1c268ae62e20ecf32ee7b364c1e307570b  libostree-2025.7.tar.xz

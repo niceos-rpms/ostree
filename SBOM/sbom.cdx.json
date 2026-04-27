@@ -1,0 +1,258 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://ostree.readthedocs.io/en/latest"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "ostree",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "ostree"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2025.7-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "d366774f1acde110730a5f1bdd0fceda1595c9ed64f5d023a42d64cd91dd8670"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "558c0a76a22d1b32566d8382083545fe220fb20a8bbd66fa6e2de01b337b8550"
+        }
+      ],
+      "purl": "pkg:rpm/ostree@2025.7-1",
+      "type": "library",
+      "version": "2025.7-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "af8d080b9585e7fd1faba8f022967e1c268ae62e20ecf32ee7b364c1e307570b"
+        }
+      ],
+      "name": "libostree-2025.7.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/ostreedev/ostree/releases/download/v2025.7/libostree-2025.7.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libostree-2025.7.tar.xz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "24cdb413163cec872dda583cc55eb070ee1472e6fb1fbf1a4a5e8aeafbeb8b8c"
+        }
+      ],
+      "name": "91-ostree.preset",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://raw.githubusercontent.com/vmware/photon/refs/heads/6.0/SPECS/ostree/91-ostree.preset"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "91-ostree.preset"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e8444b05545ef0c2158075b8bcbc97d43072e7abf0c500428fd1c7d5e3413a0c"
+        }
+      ],
+      "name": "0001-dualboot-support.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://raw.githubusercontent.com/vmware/photon/refs/heads/6.0/SPECS/ostree/0001-dualboot-support.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "0001-dualboot-support.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0cd2acef20e4b8f2894b4ce9a926cbc35195fad74cf429bd69e3d34357603039"
+        }
+      ],
+      "name": "0002-ostree-Copying-photon-config-to-boot-directory.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "0002-ostree-Copying-photon-config-to-boot-directory.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "0002-ostree-Copying-photon-config-to-boot-directory.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d7a30645def135c60902dd710ba42bee9108194753ea7afb673bd4c9e5e00b33"
+        }
+      ],
+      "name": "0003-ostree-Adding-load-env-to-menuentry.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "2"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://raw.githubusercontent.com/vmware/photon/refs/heads/6.0/SPECS/ostree/0003-ostree-Adding-load-env-to-menuentry.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "0003-ostree-Adding-load-env-to-menuentry.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4ca311355e0e5343e25e51acfc981e3adba1fef8fe53931cdd173569c9d4842e"
+        }
+      ],
+      "name": "0004-Revert-for-commit-https-github.com-ostreedev-ostree-.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "3"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://raw.githubusercontent.com/vmware/photon/refs/heads/6.0/SPECS/ostree/0004-Revert-for-commit-https-github.com-ostreedev-ostree-.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "0004-Revert-for-commit-https-github.com-ostreedev-ostree-.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://ostree.readthedocs.io/en/latest"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "ostree",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "ostree"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2025.7-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "d366774f1acde110730a5f1bdd0fceda1595c9ed64f5d023a42d64cd91dd8670"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "558c0a76a22d1b32566d8382083545fe220fb20a8bbd66fa6e2de01b337b8550"
+        }
+      ],
+      "purl": "pkg:rpm/ostree@2025.7-1",
+      "type": "library",
+      "version": "2025.7-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

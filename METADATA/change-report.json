@@ -1,0 +1,68 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "ostree",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "2025.7-1",
+        "old": "2025.7-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "ostree",
+        "old": "ostree"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "2025.7",
+        "old": "2025.7"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 6,
+      "old_total": 6,
+      "removed": [],
+      "unchanged": [
+        "0001-dualboot-support.patch",
+        "0002-ostree-Copying-photon-config-to-boot-directory.patch",
+        "0003-ostree-Adding-load-env-to-menuentry.patch",
+        "0004-Revert-for-commit-https-github.com-ostreedev-ostree-.patch",
+        "91-ostree.preset",
+        "libostree-2025.7.tar.xz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "d366774f1acde110730a5f1bdd0fceda1595c9ed64f5d023a42d64cd91dd8670",
+      "exists_in_core": true,
+      "new_sha256": "d366774f1acde110730a5f1bdd0fceda1595c9ed64f5d023a42d64cd91dd8670",
+      "old_lock_sha256": "d366774f1acde110730a5f1bdd0fceda1595c9ed64f5d023a42d64cd91dd8670"
+    },
+    "spec_file": "ostree.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "ostree",
+  "run_id": "20260427T175349Z"
+}

@@ -1,0 +1,102 @@
+{
+  "counts": {
+    "patches": 4,
+    "sources": 2,
+    "total": 6
+  },
+  "items": [
+    {
+      "dst_name": "libostree-2025.7.tar.xz",
+      "gost12": "65696295bfe80c4eec48c2946a30afaffd292bc82284a4e1521be31ec9dd0046",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "libostree-2025.7.tar.xz",
+      "remote_url": "https://github.com/ostreedev/ostree/releases/download/v2025.7/libostree-2025.7.tar.xz",
+      "sha256": "af8d080b9585e7fd1faba8f022967e1c268ae62e20ecf32ee7b364c1e307570b",
+      "size": 2134020,
+      "token": "https://github.com/ostreedev/ostree/releases/download/v2025.7/libostree-2025.7.tar.xz",
+      "wanted": "libostree-2025.7.tar.xz"
+    },
+    {
+      "dst_name": "91-ostree.preset",
+      "gost12": "83017d1500caa1147f5036b220fb8f88458dacaf84fcba0fda010e8bdc17a6ef",
+      "index": 1,
+      "kind": "Source",
+      "pool_path": "91-ostree.preset",
+      "remote_url": "https://raw.githubusercontent.com/vmware/photon/refs/heads/6.0/SPECS/ostree/91-ostree.preset",
+      "sha256": "24cdb413163cec872dda583cc55eb070ee1472e6fb1fbf1a4a5e8aeafbeb8b8c",
+      "size": 30,
+      "token": "https://raw.githubusercontent.com/vmware/photon/refs/heads/6.0/SPECS/ostree/91-ostree.preset",
+      "wanted": "91-ostree.preset"
+    },
+    {
+      "dst_name": "0001-dualboot-support.patch",
+      "gost12": "d58b3f8860eb0e9c19af8184e5571f73ad018fda706522f4aa16d58d085ea1d2",
+      "index": 0,
+      "kind": "Patch",
+      "pool_path": "0001-dualboot-support.patch",
+      "remote_url": "https://raw.githubusercontent.com/vmware/photon/refs/heads/6.0/SPECS/ostree/0001-dualboot-support.patch",
+      "sha256": "e8444b05545ef0c2158075b8bcbc97d43072e7abf0c500428fd1c7d5e3413a0c",
+      "size": 2142,
+      "token": "https://raw.githubusercontent.com/vmware/photon/refs/heads/6.0/SPECS/ostree/0001-dualboot-support.patch",
+      "wanted": "0001-dualboot-support.patch"
+    },
+    {
+      "dst_name": "0002-ostree-Copying-photon-config-to-boot-directory.patch",
+      "gost12": "df2f3d432515ee50783b681b2042ffb08e970b14bf04ed613db7416079b12c64",
+      "index": 1,
+      "kind": "Patch",
+      "pool_path": "0002-ostree-Copying-photon-config-to-boot-directory.patch",
+      "remote_url": null,
+      "sha256": "0cd2acef20e4b8f2894b4ce9a926cbc35195fad74cf429bd69e3d34357603039",
+      "size": 5276,
+      "token": "0002-ostree-Copying-photon-config-to-boot-directory.patch",
+      "wanted": "0002-ostree-Copying-photon-config-to-boot-directory.patch"
+    },
+    {
+      "dst_name": "0003-ostree-Adding-load-env-to-menuentry.patch",
+      "gost12": "878f211af3ad4035fe42ccc1572a7ec11326006e75029abab68d887cfb01cfdb",
+      "index": 2,
+      "kind": "Patch",
+      "pool_path": "0003-ostree-Adding-load-env-to-menuentry.patch",
+      "remote_url": "https://raw.githubusercontent.com/vmware/photon/refs/heads/6.0/SPECS/ostree/0003-ostree-Adding-load-env-to-menuentry.patch",
+      "sha256": "d7a30645def135c60902dd710ba42bee9108194753ea7afb673bd4c9e5e00b33",
+      "size": 1967,
+      "token": "https://raw.githubusercontent.com/vmware/photon/refs/heads/6.0/SPECS/ostree/0003-ostree-Adding-load-env-to-menuentry.patch",
+      "wanted": "0003-ostree-Adding-load-env-to-menuentry.patch"
+    },
+    {
+      "dst_name": "0004-Revert-for-commit-https-github.com-ostreedev-ostree-.patch",
+      "gost12": "8b107361e72084713ba6e12b201cb067f0b80505818bf9f8d19e4cee80647447",
+      "index": 3,
+      "kind": "Patch",
+      "pool_path": "0004-Revert-for-commit-https-github.com-ostreedev-ostree-.patch",
+      "remote_url": "https://raw.githubusercontent.com/vmware/photon/refs/heads/6.0/SPECS/ostree/0004-Revert-for-commit-https-github.com-ostreedev-ostree-.patch",
+      "sha256": "4ca311355e0e5343e25e51acfc981e3adba1fef8fe53931cdd173569c9d4842e",
+      "size": 1053,
+      "token": "https://raw.githubusercontent.com/vmware/photon/refs/heads/6.0/SPECS/ostree/0004-Revert-for-commit-https-github.com-ostreedev-ostree-.patch",
+      "wanted": "0004-Revert-for-commit-https-github.com-ostreedev-ostree-.patch"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "ostree",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2025.7-1",
+    "name": "ostree",
+    "release": "1",
+    "version": "2025.7"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "ostree.spec",
+    "gost12": "ba6f0e66cd251febca5fc015744e4295ceeab83ba16f4a00679e6daf59f533b2",
+    "preprocessed_sha256": "db9ff8380608033b32e2bedea1f5a6b1e75f7f2efc725d4444c64a9897f53a2b",
+    "sha256": "d366774f1acde110730a5f1bdd0fceda1595c9ed64f5d023a42d64cd91dd8670"
+  }
+}
